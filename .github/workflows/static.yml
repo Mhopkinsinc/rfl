@@ -41,6 +41,10 @@ jobs:
         with:
           # Upload entire repository
           path: '.'
+      # deploy-pages sometimes can't see the just-uploaded artifact yet
+      # ("Found 0 artifact(s)") when it runs immediately after the upload.
+      - name: Wait for artifact to be available
+        run: sleep 15
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
