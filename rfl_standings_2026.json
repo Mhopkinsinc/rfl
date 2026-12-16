@@ -137,10 +137,10 @@
             "text": "JA'MARR CHASE (54 pts)"
           },
           {
-            "text": "DEVONTA SMITH (33 pts)"
+            "text": "DJ MOORE (33 pts)"
           },
           {
-            "text": "DJ MOORE (33 pts)"
+            "text": "DEVONTA SMITH (33 pts)"
           },
           {
             "text": "ISAAC TESLAA (12 pts)"
@@ -168,10 +168,10 @@
             "text": "ANDREW MUKUBA (14 pts)"
           },
           {
-            "text": "ANDRE CISCO (0 pts)"
+            "text": "TYRIQUE STEVENSON (0 pts)"
           },
           {
-            "text": "TYRIQUE STEVENSON (0 pts)"
+            "text": "ANDRE CISCO (0 pts)"
           },
           {
             "text": "NATE WIGGINS (0 pts)"
@@ -284,10 +284,10 @@
             "text": "JAXON SMITH-NJIGBA (87 pts)"
           },
           {
-            "text": "GARRETT WILSON (33 pts)"
+            "text": "Deebo Samuel Sr. (33 pts)"
           },
           {
-            "text": "Deebo Samuel Sr. (33 pts)"
+            "text": "GARRETT WILSON (33 pts)"
           },
           {
             "text": "MICHAEL WILSON (21 pts)"
@@ -312,9 +312,6 @@
             "text": "TALANOA HUFANGA (17 pts)"
           },
           {
-            "text": "MARLON HUMPHREY (0 pts)"
-          },
-          {
             "text": "GENO STONE (0 pts)"
           },
           {
@@ -322,6 +319,9 @@
           },
           {
             "text": "TREVON DIGGS (0 pts)"
+          },
+          {
+            "text": "MARLON HUMPHREY (0 pts)"
           },
           {
             "text": "ALONTAE TAYLOR (0 pts)"
@@ -434,16 +434,16 @@
         "text": "WR (Top 3)",
         "children": [
           {
-            "text": "STEFON DIGGS (33 pts)"
-          },
-          {
             "text": "JALEN COKER (33 pts)"
           },
           {
-            "text": "BRIAN THOMAS JR. (12 pts)"
+            "text": "STEFON DIGGS (33 pts)"
           },
           {
             "text": "TRE HARRIS (12 pts)"
+          },
+          {
+            "text": "BRIAN THOMAS JR. (12 pts)"
           },
           {
             "text": "RASHID SHAHEED (9 pts)"
@@ -468,10 +468,10 @@
             "text": "TYKEE SMITH (21 pts)"
           },
           {
-            "text": "XAVIER WATTS (7 pts)"
+            "text": "CAMRYN BYNUM (7 pts)"
           },
           {
-            "text": "CAMRYN BYNUM (7 pts)"
+            "text": "XAVIER WATTS (7 pts)"
           },
           {
             "text": "MIKE SAINRISTIL (0 pts)"
@@ -924,16 +924,16 @@
             "text": "JULIAN BLACKMON (21 pts)"
           },
           {
-            "text": "KEVIN BYARD (14 pts)"
-          },
-          {
             "text": "TRENT MCDUFFIE (14 pts)"
           },
           {
-            "text": "MALACHI MOORE (0 pts)"
+            "text": "KEVIN BYARD (14 pts)"
           },
           {
             "text": "QUAN MARTIN (0 pts)"
+          },
+          {
+            "text": "MALACHI MOORE (0 pts)"
           },
           {
             "text": "TYLER NUBIN (0 pts)"
@@ -1071,10 +1071,10 @@
         "text": "DB (Top 3)",
         "children": [
           {
-            "text": "KYLE HAMILTON (7 pts)"
+            "text": "BRIAN BRANCH (7 pts)"
           },
           {
-            "text": "BRIAN BRANCH (7 pts)"
+            "text": "KYLE HAMILTON (7 pts)"
           },
           {
             "text": "WILL JOHNSON (0 pts)"
@@ -1227,10 +1227,10 @@
             "text": "JAYLON JOHNSON (24 pts)"
           },
           {
-            "text": "CALEN BULLOCK (14 pts)"
+            "text": "KAMREN KINCHENS (14 pts)"
           },
           {
-            "text": "KAMREN KINCHENS (14 pts)"
+            "text": "CALEN BULLOCK (14 pts)"
           },
           {
             "text": "KERBY JOSEPH (7 pts)"
@@ -1253,10 +1253,10 @@
             "text": "AIDAN HUTCHINSON (24 pts)"
           },
           {
-            "text": "Will McDonald IV (16 pts)"
+            "text": "LEONARD WILLIAMS (16 pts)"
           },
           {
-            "text": "LEONARD WILLIAMS (16 pts)"
+            "text": "Will McDonald IV (16 pts)"
           },
           {
             "text": "JAMES PEARCE JR. (2 pts)"
@@ -1383,10 +1383,10 @@
             "text": "JOSH JOBE (14 pts)"
           },
           {
-            "text": "COBIE DURANT (7 pts)"
+            "text": "KEISEAN NIXON (7 pts)"
           },
           {
-            "text": "KEISEAN NIXON (7 pts)"
+            "text": "COBIE DURANT (7 pts)"
           }
         ]
       },
@@ -1403,13 +1403,13 @@
             "text": "ZACH SIELER (8 pts)"
           },
           {
+            "text": "AARON DONALD (6 pts)"
+          },
+          {
             "text": "DERRICK HARMON (6 pts)"
           },
           {
             "text": "CALIJAH KANCEY (6 pts)"
-          },
-          {
-            "text": "AARON DONALD (6 pts)"
           }
         ]
       },
