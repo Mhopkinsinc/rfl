@@ -18,10 +18,10 @@
             "text": "COOPER DEJEAN (7 pts)"
           },
           {
-            "text": "DERWIN JAMES (0 pts)"
+            "text": "L'JARIUS SNEED (0 pts)"
           },
           {
-            "text": "L'JARIUS SNEED (0 pts)"
+            "text": "DERWIN JAMES (0 pts)"
           }
         ]
       },
@@ -131,10 +131,10 @@
         "text": "WR (Top 3)",
         "children": [
           {
-            "text": "JA'MARR CHASE (60 pts)"
+            "text": "AMON-RA ST. BROWN (60 pts)"
           },
           {
-            "text": "AMON-RA ST. BROWN (60 pts)"
+            "text": "JA'MARR CHASE (60 pts)"
           },
           {
             "text": "DJ MOORE (42 pts)"
@@ -303,7 +303,7 @@
     ]
   },
   {
-    "text": "Chris [Bears] (707 pts)",
+    "text": "Chris [Bears] (717 pts)",
     "children": [
       {
         "text": "DB (Top 3)",
@@ -312,7 +312,10 @@
             "text": "TALANOA HUFANGA (17 pts)"
           },
           {
-            "text": "ALONTAE TAYLOR (0 pts)"
+            "text": "TREVON DIGGS (0 pts)"
+          },
+          {
+            "text": "GENO STONE (0 pts)"
           },
           {
             "text": "DARON BLAND (0 pts)"
@@ -321,10 +324,7 @@
             "text": "MARLON HUMPHREY (0 pts)"
           },
           {
-            "text": "TREVON DIGGS (0 pts)"
-          },
-          {
-            "text": "GENO STONE (0 pts)"
+            "text": "ALONTAE TAYLOR (0 pts)"
           }
         ]
       },
@@ -338,16 +338,16 @@
             "text": "ALIM MCNEILL (34 pts)"
           },
           {
-            "text": "MAXX CROSBY (22 pts)"
+            "text": "CHRIS JONES (32 pts)"
           },
           {
-            "text": "CHRIS JONES (22 pts)"
+            "text": "MAXX CROSBY (22 pts)"
           },
           {
             "text": "AL-QUADIN MUHAMMAD (8 pts)"
           },
           {
-            "text": "FELIX ANUDIKE-UZOMAH (4 pts)"
+            "text": "FELIX ANUDIKE-UZOMAH (6 pts)"
           }
         ]
       },
@@ -440,10 +440,10 @@
             "text": "JALEN COKER (33 pts)"
           },
           {
-            "text": "BRIAN THOMAS JR. (12 pts)"
+            "text": "TRE HARRIS (12 pts)"
           },
           {
-            "text": "TRE HARRIS (12 pts)"
+            "text": "BRIAN THOMAS JR. (12 pts)"
           },
           {
             "text": "RASHID SHAHEED (9 pts)"
@@ -474,10 +474,10 @@
             "text": "XAVIER WATTS (7 pts)"
           },
           {
-            "text": "COLE BISHOP (0 pts)"
+            "text": "MIKE SAINRISTIL (0 pts)"
           },
           {
-            "text": "MIKE SAINRISTIL (0 pts)"
+            "text": "COLE BISHOP (0 pts)"
           }
         ]
       },
@@ -488,10 +488,10 @@
             "text": "WILL ANDERSON JR. (46 pts)"
           },
           {
-            "text": "LUKAS VAN NESS (32 pts)"
+            "text": "JALEN CARTER (32 pts)"
           },
           {
-            "text": "JALEN CARTER (32 pts)"
+            "text": "LUKAS VAN NESS (32 pts)"
           },
           {
             "text": "LAIATU LATU (24 pts)"
@@ -576,10 +576,10 @@
             "text": "TUCKER KRAFT (29 pts)"
           },
           {
-            "text": "MARK ANDREWS (18 pts)"
+            "text": "GUNNAR HELM (18 pts)"
           },
           {
-            "text": "GUNNAR HELM (18 pts)"
+            "text": "MARK ANDREWS (18 pts)"
           }
         ]
       },
@@ -609,6 +609,159 @@
     ]
   },
   {
+    "text": "Dave [Steelers] (649 pts)",
+    "children": [
+      {
+        "text": "DB (Top 3)",
+        "children": [
+          {
+            "text": "BYRON MURPHY (35 pts)"
+          },
+          {
+            "text": "DEREK STINGLEY JR. (7 pts)"
+          },
+          {
+            "text": "QUINYON MITCHELL (7 pts)"
+          },
+          {
+            "text": "JESSIE BATES (7 pts)"
+          },
+          {
+            "text": "A.J. TERRELL (0 pts)"
+          },
+          {
+            "text": "MAXWELL HAIRSTON (0 pts)"
+          }
+        ]
+      },
+      {
+        "text": "DL (Top 3)",
+        "children": [
+          {
+            "text": "DEFOREST BUCKNER (30 pts)"
+          },
+          {
+            "text": "JADEVEON CLOWNEY (22 pts)"
+          },
+          {
+            "text": "NICK BOSA (20 pts)"
+          },
+          {
+            "text": "CAMERON HEYWARD (14 pts)"
+          },
+          {
+            "text": "ED OLIVER (12 pts)"
+          },
+          {
+            "text": "MYKEL WILLIAMS (10 pts)"
+          }
+        ]
+      },
+      {
+        "text": "K (Top 1)",
+        "children": [
+          {
+            "text": "WIL LUTZ (48 pts)"
+          },
+          {
+            "text": "JAKE ELLIOTT (30 pts)"
+          }
+        ]
+      },
+      {
+        "text": "LB (Top 2)",
+        "children": [
+          {
+            "text": "ELIJAH PONDER (46 pts)"
+          },
+          {
+            "text": "DEVIN LLOYD (35 pts)"
+          },
+          {
+            "text": "KHALIL MACK (32 pts)"
+          },
+          {
+            "text": "ALEX HIGHSMITH (27 pts)"
+          },
+          {
+            "text": "KYLE VAN NOY (20 pts)"
+          }
+        ]
+      },
+      {
+        "text": "QB (Top 2)",
+        "children": [
+          {
+            "text": "BRYCE YOUNG (71 pts)"
+          },
+          {
+            "text": "CAM WARD (66 pts)"
+          },
+          {
+            "text": "PATRICK MAHOMES (64 pts)"
+          }
+        ]
+      },
+      {
+        "text": "RB (Top 2)",
+        "children": [
+          {
+            "text": "BUCKY IRVING (60 pts)"
+          },
+          {
+            "text": "JAYLEN WARREN (33 pts)"
+          },
+          {
+            "text": "CHRIS RODRIGUEZ JR. (27 pts)"
+          },
+          {
+            "text": "RACHAAD WHITE (17 pts)"
+          },
+          {
+            "text": "Woody Marks (16 pts)"
+          }
+        ]
+      },
+      {
+        "text": "TE (Top 1)",
+        "children": [
+          {
+            "text": "TRAVIS KELCE (55 pts)"
+          },
+          {
+            "text": "ORONDE GADSDEN II (16 pts)"
+          },
+          {
+            "text": "JONNU SMITH (5 pts)"
+          }
+        ]
+      },
+      {
+        "text": "WR (Top 3)",
+        "children": [
+          {
+            "text": "TETAIROA MCMILLAN (57 pts)"
+          },
+          {
+            "text": "JAKOBI MEYERS (30 pts)"
+          },
+          {
+            "text": "LADD MCCONKEY (27 pts)"
+          },
+          {
+            "text": "JAYLEN WADDLE (24 pts)"
+          },
+          {
+            "text": "KEENAN ALLEN (24 pts)"
+          },
+          {
+            "text": "JORDAN ADDISON (18 pts)"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "text": "Couto [Raiders] (647 pts)",
     "children": [
       {
@@ -624,13 +777,13 @@
             "text": "NICK EMMANWORI (7 pts)"
           },
           {
+            "text": "Pat Surtain II (0 pts)"
+          },
+          {
             "text": "Riq Woolen (0 pts)"
           },
           {
             "text": "JAHDAE BARRON (0 pts)"
-          },
-          {
-            "text": "Pat Surtain II (0 pts)"
           }
         ]
       },
@@ -638,13 +791,13 @@
         "text": "DL (Top 3)",
         "children": [
           {
-            "text": "AUSTIN BOOKER (20 pts)"
-          },
-          {
             "text": "DANIELLE HUNTER (20 pts)"
           },
           {
             "text": "MYLES GARRETT (20 pts)"
+          },
+          {
+            "text": "AUSTIN BOOKER (20 pts)"
           },
           {
             "text": "KEION WHITE (18 pts)"
@@ -743,10 +896,10 @@
             "text": "KHALIL SHAKIR (36 pts)"
           },
           {
-            "text": "XAVIER WORTHY (15 pts)"
+            "text": "WAN'DALE ROBINSON (15 pts)"
           },
           {
-            "text": "WAN'DALE ROBINSON (15 pts)"
+            "text": "XAVIER WORTHY (15 pts)"
           },
           {
             "text": "A.J. BROWN (3 pts)"
@@ -762,160 +915,7 @@
     ]
   },
   {
-    "text": "Dave [Steelers] (639 pts)",
-    "children": [
-      {
-        "text": "DB (Top 3)",
-        "children": [
-          {
-            "text": "BYRON MURPHY (35 pts)"
-          },
-          {
-            "text": "DEREK STINGLEY JR. (7 pts)"
-          },
-          {
-            "text": "JESSIE BATES (7 pts)"
-          },
-          {
-            "text": "QUINYON MITCHELL (7 pts)"
-          },
-          {
-            "text": "A.J. TERRELL (0 pts)"
-          },
-          {
-            "text": "MAXWELL HAIRSTON (0 pts)"
-          }
-        ]
-      },
-      {
-        "text": "DL (Top 3)",
-        "children": [
-          {
-            "text": "DEFOREST BUCKNER (30 pts)"
-          },
-          {
-            "text": "JADEVEON CLOWNEY (22 pts)"
-          },
-          {
-            "text": "NICK BOSA (20 pts)"
-          },
-          {
-            "text": "CAMERON HEYWARD (14 pts)"
-          },
-          {
-            "text": "ED OLIVER (12 pts)"
-          },
-          {
-            "text": "MYKEL WILLIAMS (10 pts)"
-          }
-        ]
-      },
-      {
-        "text": "K (Top 1)",
-        "children": [
-          {
-            "text": "WIL LUTZ (48 pts)"
-          },
-          {
-            "text": "JAKE ELLIOTT (30 pts)"
-          }
-        ]
-      },
-      {
-        "text": "LB (Top 2)",
-        "children": [
-          {
-            "text": "ELIJAH PONDER (41 pts)"
-          },
-          {
-            "text": "DEVIN LLOYD (35 pts)"
-          },
-          {
-            "text": "KHALIL MACK (32 pts)"
-          },
-          {
-            "text": "ALEX HIGHSMITH (27 pts)"
-          },
-          {
-            "text": "KYLE VAN NOY (20 pts)"
-          }
-        ]
-      },
-      {
-        "text": "QB (Top 2)",
-        "children": [
-          {
-            "text": "BRYCE YOUNG (71 pts)"
-          },
-          {
-            "text": "CAM WARD (66 pts)"
-          },
-          {
-            "text": "PATRICK MAHOMES (63 pts)"
-          }
-        ]
-      },
-      {
-        "text": "RB (Top 2)",
-        "children": [
-          {
-            "text": "BUCKY IRVING (60 pts)"
-          },
-          {
-            "text": "JAYLEN WARREN (33 pts)"
-          },
-          {
-            "text": "CHRIS RODRIGUEZ JR. (27 pts)"
-          },
-          {
-            "text": "RACHAAD WHITE (17 pts)"
-          },
-          {
-            "text": "Woody Marks (16 pts)"
-          }
-        ]
-      },
-      {
-        "text": "TE (Top 1)",
-        "children": [
-          {
-            "text": "TRAVIS KELCE (50 pts)"
-          },
-          {
-            "text": "ORONDE GADSDEN II (16 pts)"
-          },
-          {
-            "text": "JONNU SMITH (5 pts)"
-          }
-        ]
-      },
-      {
-        "text": "WR (Top 3)",
-        "children": [
-          {
-            "text": "TETAIROA MCMILLAN (57 pts)"
-          },
-          {
-            "text": "JAKOBI MEYERS (30 pts)"
-          },
-          {
-            "text": "LADD MCCONKEY (27 pts)"
-          },
-          {
-            "text": "KEENAN ALLEN (24 pts)"
-          },
-          {
-            "text": "JAYLEN WADDLE (24 pts)"
-          },
-          {
-            "text": "JORDAN ADDISON (18 pts)"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "text": "Tony [Cowboys] (631 pts)",
+    "text": "Tony [Cowboys] (641 pts)",
     "children": [
       {
         "text": "DB (Top 3)",
@@ -924,16 +924,16 @@
             "text": "JULIAN BLACKMON (21 pts)"
           },
           {
-            "text": "TRENT MCDUFFIE (14 pts)"
-          },
-          {
             "text": "KEVIN BYARD (14 pts)"
           },
           {
-            "text": "QUAN MARTIN (0 pts)"
+            "text": "TRENT MCDUFFIE (14 pts)"
           },
           {
             "text": "MALACHI MOORE (0 pts)"
+          },
+          {
+            "text": "QUAN MARTIN (0 pts)"
           },
           {
             "text": "TYLER NUBIN (0 pts)"
@@ -953,10 +953,10 @@
             "text": "ASHTON GILLOTTE (14 pts)"
           },
           {
-            "text": "DORANCE ARMSTRONG (10 pts)"
+            "text": "MYLES MURPHY (10 pts)"
           },
           {
-            "text": "MYLES MURPHY (10 pts)"
+            "text": "DORANCE ARMSTRONG (10 pts)"
           },
           {
             "text": "ARNOLD EBIKETIE (0 pts)"
@@ -1009,7 +1009,7 @@
         "text": "RB (Top 2)",
         "children": [
           {
-            "text": "Kenneth Walker III (58 pts)"
+            "text": "Kenneth Walker III (68 pts)"
           },
           {
             "text": "OMARION HAMPTON (36 pts)"
@@ -1059,6 +1059,156 @@
           },
           {
             "text": "CHIMERE DIKE (9 pts)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Jumps [Packers] (629 pts)",
+    "children": [
+      {
+        "text": "DB (Top 3)",
+        "children": [
+          {
+            "text": "JAYLON JOHNSON (24 pts)"
+          },
+          {
+            "text": "CALEN BULLOCK (21 pts)"
+          },
+          {
+            "text": "KAMREN KINCHENS (14 pts)"
+          },
+          {
+            "text": "KERBY JOSEPH (7 pts)"
+          },
+          {
+            "text": "JOEY PORTER JR. (0 pts)"
+          },
+          {
+            "text": "JALEN PITRE (0 pts)"
+          }
+        ]
+      },
+      {
+        "text": "DL (Top 3)",
+        "children": [
+          {
+            "text": "BYRON MURPHY II (36 pts)"
+          },
+          {
+            "text": "AIDAN HUTCHINSON (24 pts)"
+          },
+          {
+            "text": "LEONARD WILLIAMS (16 pts)"
+          },
+          {
+            "text": "Will McDonald IV (16 pts)"
+          },
+          {
+            "text": "CAMERON JORDAN (4 pts)"
+          },
+          {
+            "text": "JAMES PEARCE JR. (2 pts)"
+          }
+        ]
+      },
+      {
+        "text": "K (Top 1)",
+        "children": [
+          {
+            "text": "Andy Borregales (42 pts)"
+          },
+          {
+            "text": "HARRISON BUTKER (30 pts)"
+          }
+        ]
+      },
+      {
+        "text": "LB (Top 2)",
+        "children": [
+          {
+            "text": "BYRON YOUNG (35 pts)"
+          },
+          {
+            "text": "FRANKIE LUVU (27 pts)"
+          },
+          {
+            "text": "NICK HERBIG (22 pts)"
+          },
+          {
+            "text": "JONATHAN GREENARD (10 pts)"
+          }
+        ]
+      },
+      {
+        "text": "QB (Top 2)",
+        "children": [
+          {
+            "text": "TREVOR LAWRENCE (62 pts)"
+          },
+          {
+            "text": "MATTHEW STAFFORD (55 pts)"
+          },
+          {
+            "text": "KYLER MURRAY (17 pts)"
+          }
+        ]
+      },
+      {
+        "text": "RB (Top 2)",
+        "children": [
+          {
+            "text": "TYLER ALLGEIER (29 pts)"
+          },
+          {
+            "text": "JACORY CROSKEY-MERRITT (28 pts)"
+          },
+          {
+            "text": "KENNY GAINWELL (11 pts)"
+          },
+          {
+            "text": "RICO DOWDLE (11 pts)"
+          },
+          {
+            "text": "KALEB JOHNSON (7 pts)"
+          }
+        ]
+      },
+      {
+        "text": "TE (Top 1)",
+        "children": [
+          {
+            "text": "T.J. HOCKENSON (45 pts)"
+          },
+          {
+            "text": "HUNTER HENRY (37 pts)"
+          },
+          {
+            "text": "TYLER WARREN (26 pts)"
+          }
+        ]
+      },
+      {
+        "text": "WR (Top 3)",
+        "children": [
+          {
+            "text": "CHRISTIAN WATSON (66 pts)"
+          },
+          {
+            "text": "TEE HIGGINS (54 pts)"
+          },
+          {
+            "text": "JAMESON WILLIAMS (51 pts)"
+          },
+          {
+            "text": "PUKA NACUA (36 pts)"
+          },
+          {
+            "text": "MARVIN HARRISON JR. (21 pts)"
+          },
+          {
+            "text": "COURTLAND SUTTON (15 pts)"
           }
         ]
       }
@@ -1218,157 +1368,7 @@
     ]
   },
   {
-    "text": "Jumps [Packers] (623 pts)",
-    "children": [
-      {
-        "text": "DB (Top 3)",
-        "children": [
-          {
-            "text": "JAYLON JOHNSON (24 pts)"
-          },
-          {
-            "text": "CALEN BULLOCK (21 pts)"
-          },
-          {
-            "text": "KAMREN KINCHENS (14 pts)"
-          },
-          {
-            "text": "KERBY JOSEPH (7 pts)"
-          },
-          {
-            "text": "JOEY PORTER JR. (0 pts)"
-          },
-          {
-            "text": "JALEN PITRE (0 pts)"
-          }
-        ]
-      },
-      {
-        "text": "DL (Top 3)",
-        "children": [
-          {
-            "text": "BYRON MURPHY II (36 pts)"
-          },
-          {
-            "text": "AIDAN HUTCHINSON (24 pts)"
-          },
-          {
-            "text": "LEONARD WILLIAMS (16 pts)"
-          },
-          {
-            "text": "Will McDonald IV (16 pts)"
-          },
-          {
-            "text": "CAMERON JORDAN (4 pts)"
-          },
-          {
-            "text": "JAMES PEARCE JR. (2 pts)"
-          }
-        ]
-      },
-      {
-        "text": "K (Top 1)",
-        "children": [
-          {
-            "text": "Andy Borregales (36 pts)"
-          },
-          {
-            "text": "HARRISON BUTKER (30 pts)"
-          }
-        ]
-      },
-      {
-        "text": "LB (Top 2)",
-        "children": [
-          {
-            "text": "BYRON YOUNG (35 pts)"
-          },
-          {
-            "text": "FRANKIE LUVU (27 pts)"
-          },
-          {
-            "text": "NICK HERBIG (22 pts)"
-          },
-          {
-            "text": "JONATHAN GREENARD (10 pts)"
-          }
-        ]
-      },
-      {
-        "text": "QB (Top 2)",
-        "children": [
-          {
-            "text": "TREVOR LAWRENCE (62 pts)"
-          },
-          {
-            "text": "MATTHEW STAFFORD (55 pts)"
-          },
-          {
-            "text": "KYLER MURRAY (17 pts)"
-          }
-        ]
-      },
-      {
-        "text": "RB (Top 2)",
-        "children": [
-          {
-            "text": "TYLER ALLGEIER (29 pts)"
-          },
-          {
-            "text": "JACORY CROSKEY-MERRITT (28 pts)"
-          },
-          {
-            "text": "KENNY GAINWELL (11 pts)"
-          },
-          {
-            "text": "RICO DOWDLE (11 pts)"
-          },
-          {
-            "text": "KALEB JOHNSON (7 pts)"
-          }
-        ]
-      },
-      {
-        "text": "TE (Top 1)",
-        "children": [
-          {
-            "text": "T.J. HOCKENSON (45 pts)"
-          },
-          {
-            "text": "HUNTER HENRY (29 pts)"
-          },
-          {
-            "text": "TYLER WARREN (26 pts)"
-          }
-        ]
-      },
-      {
-        "text": "WR (Top 3)",
-        "children": [
-          {
-            "text": "CHRISTIAN WATSON (66 pts)"
-          },
-          {
-            "text": "TEE HIGGINS (54 pts)"
-          },
-          {
-            "text": "JAMESON WILLIAMS (51 pts)"
-          },
-          {
-            "text": "PUKA NACUA (36 pts)"
-          },
-          {
-            "text": "MARVIN HARRISON JR. (21 pts)"
-          },
-          {
-            "text": "COURTLAND SUTTON (15 pts)"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "text": "Mario [Jets] (601 pts)",
+    "text": "Mario [Jets] (603 pts)",
     "children": [
       {
         "text": "DB (Top 3)",
@@ -1383,10 +1383,10 @@
             "text": "JOSH JOBE (14 pts)"
           },
           {
-            "text": "KEISEAN NIXON (7 pts)"
+            "text": "COBIE DURANT (7 pts)"
           },
           {
-            "text": "COBIE DURANT (7 pts)"
+            "text": "KEISEAN NIXON (7 pts)"
           }
         ]
       },
@@ -1406,10 +1406,10 @@
             "text": "CALIJAH KANCEY (6 pts)"
           },
           {
-            "text": "DERRICK HARMON (6 pts)"
+            "text": "AARON DONALD (6 pts)"
           },
           {
-            "text": "AARON DONALD (6 pts)"
+            "text": "DERRICK HARMON (6 pts)"
           }
         ]
       },
@@ -1462,7 +1462,7 @@
         "text": "RB (Top 2)",
         "children": [
           {
-            "text": "RHAMONDRE STEVENSON (42 pts)"
+            "text": "RHAMONDRE STEVENSON (44 pts)"
           },
           {
             "text": "CAM SKATTEBO (31 pts)"
